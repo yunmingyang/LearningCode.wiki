@@ -1,55 +1,14 @@
-# Chapter11
-t  
-t  
-t  
-t 
-t  
-t  
-t  
-t  
-t  
-t  
-t  
-t  
-t  
-t  
-t  
-t  
-t  
-t  
-t  
-t  
-t  
-t  
-t 
-t  
-t  
-t  
-t  
-t  
-t  
-t  
-t  
-t  
-t   
-t  
-t  
-t  
-t  
-t  
-t  
-t  
-t  
-t  
-t 
-t  
-t  
-t  
-t  
-t  
-t  
-t  
-t  
-t  
-t   
 ## Chapter1
+* 随机抽取方法 random.choice()
+* 若未实现__contains__方法,那么在使用in运算符时候就会进行一次**隐式**的迭代搜索,实现隐式的迭代搜索可以通过实现__getitem__来实现
+* sorted不改变顺序,并且会调用key所对应的自定方法
+* for实际是调用iter(x),x需要实现__iter__方法
+* tips
+    * 通常无需直接使用特殊方法,除非有大量的元编程存在
+    * 直接调用特殊方法的次数应远远低于实现它们的次数
+    * __init__是一个例外,例如调用超类构造器
+* str与repr
+    * 理论上str区别于repr的地方是更易被终端用户所理解,且会被str和print函数调用,但其实应看其具体的实现方式
+    * !r/%r会调用repr
+    * 若未实现str,解释器会调用repr
+## Chapter2
