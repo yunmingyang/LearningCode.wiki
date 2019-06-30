@@ -1,1 +1,1 @@
-Home[https://github.com/yunmingyang/LearningCode/wiki]
+[Home](https://github.com/yunmingyang/LearningCode/wiki)
