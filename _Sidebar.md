@@ -1,5 +1,5 @@
-# [HOME]()
-## Fluent Python
-[Chapter1]
+# [HOME](https://github.com/yunmingyang/LearningCode/wiki)
+## [Fluent Python]()
+[Chapter1]()
 
-## Thinking in Java
+## [Thinking in Java]()
