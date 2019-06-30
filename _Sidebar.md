@@ -1,6 +1,5 @@
-# [HOME](https://github.com/yunmingyang/LearningCode/wiki)
-==========================================================
+# [HOME](https://github.com/yunmingyang/LearningCode/wiki)  
 ## Fluent Python
-    * [Chapter1](https://github.com/yunmingyang/LearningCode/wiki/Fluent-Python#Chapter1)
+* [Chapter1](https://github.com/yunmingyang/LearningCode/wiki/Fluent-Python#Chapter1)
 
 ## Thinking in Java
