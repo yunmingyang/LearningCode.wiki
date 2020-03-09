@@ -100,6 +100,15 @@
   * 类(创建实例时)
   * 类实例(需要定义__call__)
   * 生成器函数
+* 函数__dict__属性存储赋予它的用户属性.eg:
+  ```
+    def hw():
+        print('hello')
+    hw.short_description = 'a'
+    print(hw.__dict__)
+  ```
+  若没赋任何用户属性给它__dict__会输出{}
+* 
 
 ## Others:
 * python5大标准数据类型
@@ -167,18 +176,15 @@ is，not is。主要比较是否引用相同对象。
 ### 成员运算符
 in，not in
 ### import
-  在 python 用 import 或者 from...import 来导入相应的模块。
-  将整个模块(somemodule)导入，格式为： import somemodule。
-  从某个模块中导入某个函数,格式为： from somemodule import somefunction
-  从某个模块中导入多个函数,格式为： from somemodule import firstfunc, secondfunc, thirdfunc。
-  将某个模块中的全部函数导入，格式为： from somemodule import *。
+* 在 python 用 import 或者 from...import 来导入相应的模块。
+* 将整个模块(somemodule)导入，格式为： import somemodule。
+* 从某个模块中导入某个函数,格式为： from somemodule import somefunction
+* 从某个模块中导入多个函数,格式为： from somemodule import firstfunc, secondfunc, thirdfunc。
+* 将某个模块中的全部函数导入，格式为： from somemodule import *。
 ### 包
-  目录只有包含一个叫做__init__.py的文件才会被认作是一个包
-  __all__,为了确保一些大小写不区分的系统，如windows，import *时候出现问题，所以可以在这个变量中，由作者填入包名，来进行导入
+* 目录只有包含一个叫做__init__.py的文件才会被认作是一个包
+* __all__,为了确保一些大小写不区分的系统，如windows，import *时候出现问题，所以可以在这个变量中，由作者填入包名，来进行导入
 ### tips
-  *args和**kwargs，前者是一个tuple，后者是一个字典
-  python中只有模块、类以及函数才会引入新的作用域，其它代码块不会引入新作用域
-  内部作用域想要修改外部作用域变量时候，要使用global关键字
-  修改嵌套作用域的变量就要使用nonlocal关键字
-### str.join
-  该函数不会修改原字符串
+* python中只有模块、类以及函数才会引入新的作用域，其它代码块不会引入新作用域
+* 内部作用域想要修改外部作用域变量时候，要使用global关键字
+* 修改嵌套作用域的变量就要使用nonlocal关键字
